@@ -1,6 +1,6 @@
 build website:
   image: node:lts
-  image: alipine
+  image: alpine
   script:
     - npm install
     - npm install -g gatsby-cli
