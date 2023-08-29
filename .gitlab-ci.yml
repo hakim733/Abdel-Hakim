@@ -1,11 +1,5 @@
-
-build website:
-  image: bash
-  image: node:lts
-  script:
-    - npm install
-    - npm install -g gatsby-cli
-    - gatsby build
-  artifacts:
-    paths:
-      - ./public
+build website :
+  script :
+    -npm install
+    -npm install -g gatsby-cli
+    -gatsby build
