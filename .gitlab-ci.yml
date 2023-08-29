@@ -1,5 +1,5 @@
 build website:
-  image: node:16
+  image: node:lts
   script:
     - npm install
     - npm install -g gatsby-cli
