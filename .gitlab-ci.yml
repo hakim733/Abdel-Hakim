@@ -1,4 +1,6 @@
+
 build website:
+  image: bash
   image: node:lts
   script:
     - npm install
