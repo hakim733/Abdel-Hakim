@@ -1,5 +1,4 @@
 build website:
-  image: node:lts
   image: node:8
   script:
     - npm install
